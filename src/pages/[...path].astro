@@ -1,0 +1,23 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getPosts, formatDate } from '../posts';
+import { site } from '../site';
+
+export async function getStaticPaths() {
+  return (await getPosts()).map((post) => ({ params: { path: post.path }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post.entry);
+---
+<Base title={post.entry.data.title} description={post.entry.data.description}>
+  <article class="wrap prose">
+    <h1>{post.entry.data.title}</h1>
+    <p class="meta byline">
+      {site.name} · <time datetime={post.date.toISOString()}>{formatDate(post.date)}</time> · {post.minutes} min de leitura
+    </p>
+    <Content />
+    <p class="back"><a href="/">← Todos os textos</a></p>
+  </article>
+</Base>

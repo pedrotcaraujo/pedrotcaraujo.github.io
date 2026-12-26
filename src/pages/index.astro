@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+import { getPosts, formatDate } from '../posts';
+
+const posts = await getPosts();
+---
+<Base>
+  <div class="wrap">
+    <h1 class="intro">{site.intro}</h1>
+    <ul class="posts">
+      {posts.map((post) => (
+        <li>
+          <p class="meta">
+            <time datetime={post.date.toISOString()}>{formatDate(post.date)}</time> · {post.minutes} min de leitura
+          </p>
+          <h2><a href={post.url}>{post.entry.data.title}</a></h2>
+          <p class="summary">{post.entry.data.description}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>
