@@ -13,4 +13,6 @@ Crie `src/content/blog/AAAA-MM-DD-slug.md` com `title` e `description` no front 
 
 ## Publicar
 
-Antes do primeiro deploy, em Settings → Pages do repositório, mude a fonte para **GitHub Actions**. Depois disso, cada push na `master` publica o site.
+Cada push na `master` publica o site pelo GitHub Actions. Em Settings → Pages, a fonte precisa estar em **GitHub Actions**.
+
+Convenções de código, design e conteúdo estão em [AGENTS.md](AGENTS.md).
