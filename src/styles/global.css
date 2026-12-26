@@ -22,7 +22,8 @@ img { max-width: 100%; height: auto; }
 .topbar { border-bottom: 1px solid var(--line); }
 .topbar .wrap { display: flex; justify-content: space-between; align-items: center; height: 4rem; }
 .topbar a { text-decoration: none; }
-.name { font-size: 1.125rem; font-weight: 700; }
+.name { display: flex; align-items: center; gap: .625rem; font-size: 1.125rem; font-weight: 700; }
+.name img { border-radius: 50%; }
 footer { border-top: 1px solid var(--line); padding-block: 2rem; margin-top: 4rem; }
 footer, .meta { font-size: .875rem; line-height: 1.45; color: var(--muted); }
 

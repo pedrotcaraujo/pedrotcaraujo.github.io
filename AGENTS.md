@@ -35,7 +35,7 @@ Depois de mudar `astro.config.mjs`, reinicie o servidor local.
 Foco em leitura longa, sóbrio e discreto, inspirado no Medium, sem copiar marca ou fontes proprietárias.
 
 - Source Serif 4 no corpo dos artigos; Inter em títulos, navegação e metadados.
-- Coluna única de até 680px. Home em lista, sem cards nem imagens.
+- Coluna única de até 680px. Home em lista, sem cards nem imagens. A única imagem fixa é a foto pequena no cabeçalho.
 - Só cores neutras (variáveis em `global.css`), sem degradês. Cor apenas no destaque de código.
 - Claro e escuro seguem `prefers-color-scheme`.
 - Animações suaves, quase imperceptíveis, sempre dentro de `prefers-reduced-motion: no-preference`.

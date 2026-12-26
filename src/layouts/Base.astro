@@ -21,7 +21,10 @@ const { title, description = site.intro } = Astro.props;
   <body>
     <header class="topbar">
       <div class="wrap">
-        <a class="name" href="/">{site.name}</a>
+        <a class="name" href="/">
+          <img src="/img/avatar.jpg" width="32" height="32" alt="" />
+          {site.name}
+        </a>
         <a href="/about/">Sobre</a>
       </div>
     </header>
