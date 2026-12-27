@@ -29,6 +29,10 @@ const { title, description = site.intro } = Astro.props;
       </div>
     </header>
     <main><slot /></main>
-    <footer class="wrap">© {new Date().getFullYear()} {site.name} · <a href="/atom.xml">RSS</a></footer>
+    <footer class="wrap">
+      © {new Date().getFullYear()} {site.name}
+      {site.links.map((link) => <> · <a href={link.url} rel="me">{link.label}</a></>)}
+      {' · '}<a href="/atom.xml">RSS</a>
+    </footer>
   </body>
 </html>
