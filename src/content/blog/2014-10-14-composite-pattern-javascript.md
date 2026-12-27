@@ -1,6 +1,7 @@
 ---
 title: "Explorando o Composite pattern JavaScript"
 description: "Design Patterns é um assunto bem comum em todas as linguagens de programação, é o mais importante assunto quando se trata em manutenibilidade de código. Um pattern é uma solução reutilizável que pode ser aplicada em um projeto desenvolvimento de software e, hoje vamos explorar o Composite pattern com implementação JavaScript."
+draft: true
 ---
 
 Design Patterns é um assunto bem comum em todas as linguagens de programação, é o mais importante assunto quando se trata em manutenibilidade de código. Um pattern é uma solução reutilizável que pode ser aplicada em um projeto desenvolvimento de software e, hoje vamos explorar o **Composite** pattern com implementação JavaScript.

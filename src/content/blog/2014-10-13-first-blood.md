@@ -1,6 +1,7 @@
 ---
 title: "First Blood"
 description: "Pessoal, é com muito orgulho que hoje estou aqui lançando meu novo site e agora com foco especialmente no meu blog. Pois é, a partir de agora gostaria de freqüentemente postar algumas coisas sobre a web, minha carreira profissional e bastante sobre JavaScript."
+draft: true
 ---
 
 Pessoal, é com muito orgulho que hoje estou aqui lançando meu novo site e agora com foco especialmente no meu blog. Pois é, a partir de agora gostaria de freqüentemente postar algumas coisas sobre a web, minha carreira profissional e bastante sobre JavaScript.

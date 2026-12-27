@@ -1,6 +1,7 @@
 ---
 title: "Auto-execução de contrutores usando keyword 'new'"
 description: "Existem diversas coisas em JavaScript que deixam a gente de boquiaberta, e diria que isso é um dos motivos que aumenta minha paixão pela linguagem."
+draft: true
 ---
 
 Existem diversas coisas em JavaScript que deixam a gente de boquiaberta, e diria que isso é um dos motivos que aumenta minha paixão pela linguagem.
